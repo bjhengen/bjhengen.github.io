@@ -134,3 +134,11 @@ I set one test for the work. After six months, the quality score has to have imp
 Between now and then I'll keep working on both sides: Quartermaster itself, and the way I monitor and judge it. Part 2 is the build: how the judge was validated, how the frozen questions work, and what it costs. Part 3 is what it caught. I don't publish the text of any real turn, so everything in those posts will be a count or a mean.
 
 It's a start. If you're building agents, I'd put as much thought into how you'll monitor them as into the agents themselves.
+
+---
+
+## About the Author
+
+Brian Hengen is a Vice President at Oracle, leading technical sales engineering teams. The views and opinions expressed in this blog are his own and do not necessarily reflect those of Oracle.
+
+{{< author >}}
